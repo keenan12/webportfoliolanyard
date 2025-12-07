@@ -1,0 +1,32 @@
+CATATAN PENGEMBANGAN WEBSITE PORTFOLIO
+======================================
+
+TEKNOLOGI YANG DIGUNAKAN:
+-------------------------
+1. Framework: Next.js 14 (App Router)
+2. Bahasa: TypeScript (.tsx)
+3. Styling: Tailwind CSS
+4. Animasi: Framer Motion
+5. 3D & Fisika: 
+   - React Three Fiber (R3F)
+   - React Three Rapier (Physics)
+   - Three.js
+
+PANDUAN EDIT FILE:
+------------------
+
+1. MENGUBAH LANYARD (KARTU 3D):
+   - File Logic: `app/components/Lanyard/Lanyard.tsx`
+   - Mengganti Gambar Tali: Ganti file `public/assets/lanyard/lanyard.png`
+   - Mengganti Model Kartu: Ganti file `public/assets/lanyard/card.glb`
+     (Catatan: Pastikan file GLB valid dan tidak korup)
+
+2. MENGUBAH WARNA & TEMA:
+   - Warna Utama (Neon, Background): edit `tailwind.config.ts`
+   - CSS Global: edit `app/globals.css`
+
+3. MENGUBAH ANIMASI:
+   - Animasi Scroll: Cari tag `<motion.div>` di setiap komponen.
+   - Animasi Teks Hero: Ada di `app/components/Hero.tsx` bagian `variants`.
+
+
